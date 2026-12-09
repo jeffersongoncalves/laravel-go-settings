@@ -2,6 +2,10 @@
 
 # Laravel Go Settings
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-settings?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-settings/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-settings/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-settings/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-settings?style=flat-square)](LICENSE.md)
+
 Strongly typed settings stored in the database for [Laravel for Go](https://go.laravel.com). A settings group is a plain struct with json tags. Read it with `Get`, change it, store it with `Save`.
 
 Inspired by [spatie/laravel-settings](https://github.com/spatie/laravel-settings) and **table-compatible with it**: same `settings` table, one row per property, the payload being the JSON-encoded value. A PHP app using spatie/laravel-settings and a Go app using this module can share the same database.
